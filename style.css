@@ -1,0 +1,1013 @@
+/*==================================================
+    UT PRACTICE EXAM VER-03
+==================================================*/
+
+
+/*==================================================
+RESET
+==================================================*/
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+
+/*==================================================
+BODY
+==================================================*/
+
+body{
+
+    font-family:
+
+        "Segoe UI",
+
+        Tahoma,
+
+        Geneva,
+
+        Verdana,
+
+        sans-serif;
+
+    background:#0d1117;
+
+    color:#ffffff;
+
+    min-height:100vh;
+
+}
+
+
+/*==================================================
+LINK
+==================================================*/
+
+a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+
+/*==================================================
+PAGE
+==================================================*/
+
+#loginPage,
+#dashboardPage,
+#modePage,
+#petunjukPage,
+#ujianPage,
+#hasilPage{
+
+    display:none;
+
+    width:100%;
+
+    min-height:100vh;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+}
+
+
+/*==================================================
+SPLASH
+==================================================*/
+
+#splash{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#0d1117;
+
+    z-index:9999;
+
+}
+
+
+/*==================================================
+LOGO
+==================================================*/
+
+.logoBox{
+
+    text-align:center;
+
+}
+
+
+.logoBox h1{
+
+    font-size:90px;
+
+}
+
+
+.logoBox h2{
+
+    color:#58a6ff;
+
+    margin-top:15px;
+
+}
+
+
+.logoBox h3{
+
+    color:#f1c40f;
+
+    margin-top:15px;
+
+}
+
+
+.logoBox p{
+
+    color:#aaaaaa;
+
+    margin-top:8px;
+
+}
+
+
+/*==================================================
+LOADING
+==================================================*/
+
+.loading{
+
+    width:240px;
+
+    height:10px;
+
+    background:#30363d;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin:auto;
+
+    margin-top:30px;
+
+}
+
+
+.loading::before{
+
+    content:"";
+
+    display:block;
+
+    width:40%;
+
+    height:100%;
+
+    background:#2ecc71;
+
+    animation:loading 1.5s infinite;
+
+}
+
+
+@keyframes loading{
+
+    from{
+
+        margin-left:-40%;
+
+    }
+
+    to{
+
+        margin-left:100%;
+
+    }
+
+}
+
+
+/*==================================================
+CARD
+==================================================*/
+
+.card{
+
+    width:550px;
+
+    max-width:95%;
+
+    background:#161b22;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    box-shadow:
+
+        0 0 30px
+
+        rgba(0,0,0,.45);
+
+}
+
+
+/*==================================================
+TITLE
+==================================================*/
+
+.card h1{
+
+    color:#58a6ff;
+
+    text-align:center;
+
+}
+
+
+.card h2{
+
+    text-align:center;
+
+    margin-top:10px;
+
+}
+
+
+.card h3{
+
+    text-align:center;
+
+    color:#2ecc71;
+
+    margin-top:10px;
+
+}
+
+
+.card hr{
+
+    margin:20px 0;
+
+    border:1px solid #30363d;
+
+}
+
+/*==================================================
+INPUT
+==================================================*/
+
+input[type="text"],
+input[type="password"]{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-top:10px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:10px;
+
+    background:#21262d;
+
+    color:#ffffff;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus{
+
+    border:2px solid #58a6ff;
+
+}
+
+
+/*==================================================
+LABEL
+==================================================*/
+
+label{
+
+    font-size:17px;
+
+}
+
+
+/*==================================================
+RADIO
+==================================================*/
+
+input[type="radio"]{
+
+    margin-right:10px;
+
+    transform:scale(1.15);
+
+}
+
+
+/*==================================================
+BUTTON
+==================================================*/
+
+button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#238636;
+
+    color:#ffffff;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+button:hover{
+
+    background:#2ea043;
+
+    transform:translateY(-2px);
+
+}
+
+button:active{
+
+    transform:scale(.98);
+
+}
+
+button:disabled{
+
+    background:#555555;
+
+    cursor:not-allowed;
+
+}
+
+
+/*==================================================
+DASHBOARD
+==================================================*/
+
+#dashboardPage button{
+
+    text-align:left;
+
+}
+
+
+/*==================================================
+MODE
+==================================================*/
+
+#modePage label{
+
+    display:block;
+
+    padding:10px;
+
+    cursor:pointer;
+
+}
+
+
+/*==================================================
+PETUNJUK
+==================================================*/
+
+#petunjukPage p{
+
+    margin:10px 0;
+
+    line-height:1.7;
+
+}
+
+
+/*==================================================
+HEADER CBT
+==================================================*/
+
+header{
+
+    width:100%;
+
+    background:#161b22;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+    text-align:center;
+
+}
+
+header h2{
+
+    color:#58a6ff;
+
+}
+
+header h3{
+
+    color:#2ecc71;
+
+    margin-top:10px;
+
+}
+
+header p{
+
+    margin-top:10px;
+
+}
+
+
+/*==================================================
+TIMER
+==================================================*/
+
+#timer{
+
+    color:#f1c40f;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+
+/*==================================================
+PROGRESS
+==================================================*/
+
+.progress{
+
+    width:100%;
+
+    height:15px;
+
+    background:#30363d;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-top:20px;
+
+}
+
+#progressBar{
+
+    width:0%;
+
+    height:100%;
+
+    background:#2ecc71;
+
+    transition:.4s;
+
+}
+
+/*==================================================
+SOAL
+==================================================*/
+
+#soal{
+
+    background:#161b22;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    min-height:160px;
+
+    line-height:1.8;
+
+    font-size:18px;
+
+    box-shadow:
+
+        0 0 15px
+
+        rgba(0,0,0,.35);
+
+}
+
+
+/*==================================================
+SOURCE CODE
+==================================================*/
+
+#questionCode{
+
+    background:#0d1117;
+
+    color:#58a6ff;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    overflow:auto;
+
+    font-size:15px;
+
+    line-height:1.6;
+
+}
+
+
+/*==================================================
+PILIHAN JAWABAN
+==================================================*/
+
+#pilihanJawaban{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+
+#pilihanJawaban button{
+
+    text-align:left;
+
+    padding:16px;
+
+    font-size:17px;
+
+    background:#21262d;
+
+    border:2px solid transparent;
+
+}
+
+
+/*==================================================
+HOVER JAWABAN
+==================================================*/
+
+#pilihanJawaban button:hover{
+
+    border-color:#58a6ff;
+
+}
+
+
+/*==================================================
+SELECTED
+==================================================*/
+
+.selected{
+
+    background:#2f6fed !important;
+
+    border-color:#7fb8ff !important;
+
+    color:#ffffff !important;
+
+}
+
+
+/*==================================================
+CORRECT
+==================================================*/
+
+.correct{
+
+    background:#2ecc71 !important;
+
+    border-color:#7ef0a5 !important;
+
+    color:#ffffff !important;
+
+}
+
+
+/*==================================================
+WRONG
+==================================================*/
+
+.wrong{
+
+    background:#e74c3c !important;
+
+    border-color:#ff8f86 !important;
+
+    color:#ffffff !important;
+
+}
+
+
+/*==================================================
+NAVIGASI
+==================================================*/
+
+.navigasi{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+
+.navigasi button{
+
+    flex:1;
+
+}
+
+
+/*==================================================
+POPUP
+==================================================*/
+
+#popup{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.75);
+
+    z-index:99999;
+
+}
+
+
+.popupCard{
+
+    width:420px;
+
+    max-width:90%;
+
+    background:#161b22;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:
+
+        0 0 30px
+
+        rgba(0,0,0,.5);
+
+}
+
+
+.popupCard h2{
+
+    color:#f1c40f;
+
+}
+
+
+.popupCard p{
+
+    margin:20px 0;
+
+    line-height:1.7;
+
+}
+
+
+.popupCard button{
+
+    margin-top:10px;
+
+}
+
+/*==================================================
+HASIL UJIAN
+==================================================*/
+
+#hasilPage .card{
+
+    text-align:center;
+
+}
+
+#hasilNama{
+
+    color:#58a6ff;
+
+    margin-top:10px;
+
+}
+
+#hasilRole{
+
+    color:#2ecc71;
+
+    margin-top:5px;
+
+}
+
+#hasilMapel,
+#hasilMode{
+
+    color:#cccccc;
+
+    margin-top:10px;
+
+}
+
+#nilaiAkhir{
+
+    font-size:80px;
+
+    color:#f1c40f;
+
+    font-weight:bold;
+
+    margin:25px 0;
+
+}
+
+#hasilPage p{
+
+    margin:12px 0;
+
+    font-size:18px;
+
+}
+
+
+/*==================================================
+BUTTON HASIL
+==================================================*/
+
+#hasilPage button{
+
+    margin-top:12px;
+
+}
+
+
+/*==================================================
+RESPONSIVE TABLET
+==================================================*/
+
+@media (max-width:992px){
+
+    .card{
+
+        width:90%;
+
+    }
+
+}
+
+
+/*==================================================
+RESPONSIVE MOBILE
+==================================================*/
+
+@media (max-width:768px){
+
+    .logoBox h1{
+
+        font-size:65px;
+
+    }
+
+    .logoBox h2{
+
+        font-size:24px;
+
+    }
+
+    .logoBox h3{
+
+        font-size:20px;
+
+    }
+
+    .card{
+
+        width:100%;
+
+        padding:25px;
+
+    }
+
+    header{
+
+        padding:15px;
+
+    }
+
+    #timer{
+
+        font-size:24px;
+
+    }
+
+    #soal{
+
+        font-size:16px;
+
+        padding:18px;
+
+    }
+
+    #pilihanJawaban button{
+
+        font-size:16px;
+
+        padding:14px;
+
+    }
+
+    .navigasi{
+
+        flex-direction:column;
+
+    }
+
+    .navigasi button{
+
+        width:100%;
+
+    }
+
+}
+
+
+/*==================================================
+RESPONSIVE HP KECIL
+==================================================*/
+
+@media (max-width:480px){
+
+    .logoBox h1{
+
+        font-size:50px;
+
+    }
+
+    .logoBox h2{
+
+        font-size:20px;
+
+    }
+
+    .logoBox h3{
+
+        font-size:18px;
+
+    }
+
+    .card{
+
+        padding:20px;
+
+    }
+
+    button{
+
+        font-size:15px;
+
+        padding:13px;
+
+    }
+
+    input{
+
+        font-size:15px;
+
+    }
+
+}
+
+
+/*==================================================
+ANIMATION
+==================================================*/
+
+.card{
+
+    animation:fadeIn .35s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/*==================================================
+SCROLLBAR
+==================================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#161b22;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#58a6ff;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#2f6fed;
+
+}
+
+
+/*==================================================
+SELESAI
+UT PRACTICE EXAM
+VERSION 3
+==================================================*/

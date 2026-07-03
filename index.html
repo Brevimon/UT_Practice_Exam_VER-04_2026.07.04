@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+
+        UT PRACTICE EXAM VER-03
+
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+<!-- ========================================= -->
+<!-- SPLASH -->
+<!-- ========================================= -->
+
+<div id="splash">
+
+    <div class="logoBox">
+
+        <h1>
+
+            🎓
+
+        </h1>
+
+        <h2>
+
+            UNIVERSITAS TERBUKA
+
+        </h2>
+
+        <h3>
+
+            UT PRACTICE EXAM
+
+        </h3>
+
+        <p>
+
+            Version 3.0
+
+        </p>
+
+        <p>
+
+            MSIM4203
+
+        </p>
+
+        <p>
+
+            Algoritma dan Pemrograman
+
+        </p>
+
+        <br>
+
+        <div class="loading">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ========================================= -->
+<!-- LOGIN -->
+<!-- ========================================= -->
+
+<div
+    id="loginPage"
+    style="display:none;">
+
+    <div class="card">
+
+        <h1>
+
+            🎓 UT PRACTICE EXAM
+
+        </h1>
+
+        <h3>
+
+            Algoritma dan Pemrograman
+
+        </h3>
+
+        <br>
+
+        <label>
+
+            Username
+
+        </label>
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Masukkan Username">
+
+        <br><br>
+
+        <label>
+
+            Password
+
+        </label>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Masukkan Password">
+
+        <br><br>
+
+        <button id="btnLogin">
+
+            LOGIN
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ========================================= -->
+<!-- DASHBOARD -->
+<!-- ========================================= -->
+
+<div
+    id="dashboardPage"
+    style="display:none;">
+
+    <div class="card">
+
+        <h1>
+
+            Dashboard
+
+        </h1>
+
+        <h2 id="namaUser">
+
+        </h2>
+
+        <h3 id="roleUser">
+
+        </h3>
+
+        <hr>
+
+        <h3>
+
+            Pilih Mata Kuliah
+
+        </h3>
+
+        <br>
+
+        <button id="btnAlgoritma">
+
+            📘 Algoritma dan Pemrograman
+
+        </button>
+
+        <br><br>
+
+        <button id="btnAgama">
+
+            🕌 Pendidikan Agama
+
+        </button>
+
+        <br><br>
+
+        <button id="btnPPKn">
+
+            🏛 Pendidikan Pancasila
+
+        </button>
+
+        <br><br>
+
+        <button id="btnMatematika">
+
+            ➗ Matematika
+
+        </button>
+
+        <br><br>
+
+        <button id="btnIndonesia">
+
+            🇮🇩 Bahasa Indonesia
+
+        </button>
+
+        <br><br>
+
+        <button id="btnInggris">
+
+            🇬🇧 Bahasa Inggris
+
+        </button>
+
+        <br><br>
+
+        <button id="btnLogout">
+
+            🚪 Logout
+
+        </button>
+
+    </div>
+
+</div>
+<!-- ========================================= -->
+<!-- MODE -->
+<!-- ========================================= -->
+
+<div
+    id="modePage"
+    style="display:none;">
+
+    <div class="card">
+
+        <h1>
+
+            Selamat Datang
+
+        </h1>
+
+        <h2 id="namaPeserta">
+
+        </h2>
+
+        <h3 id="namaMapel">
+
+        </h3>
+
+        <hr>
+
+        <h3>
+
+            Pilih Mode
+
+        </h3>
+
+        <br>
+
+        <label>
+
+            <input
+                type="radio"
+                name="mode"
+                value="belajar">
+
+            📖 Belajar
+
+        </label>
+
+        <br><br>
+
+        <label>
+
+            <input
+                type="radio"
+                name="mode"
+                value="latihan">
+
+            📝 Latihan
+
+        </label>
+
+        <br><br>
+
+        <label>
+
+            <input
+                type="radio"
+                name="mode"
+                value="ujian">
+
+            🎓 Ujian
+
+        </label>
+
+        <br><br>
+
+        <button id="btnMode">
+
+            LANJUT
+
+        </button>
+
+        <br><br>
+
+        <button id="btnKembaliDashboard">
+
+            ⬅ Kembali
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ========================================= -->
+<!-- PETUNJUK -->
+<!-- ========================================= -->
+
+<div
+    id="petunjukPage"
+    style="display:none;">
+
+    <div class="card">
+
+        <h1>
+
+            Petunjuk
+
+        </h1>
+
+        <h3>
+
+            Mode :
+            <span id="petunjukMode">
+
+            </span>
+
+        </h3>
+
+        <hr>
+
+        <p>
+
+            Mata Kuliah :
+
+            <span id="infoMapel">
+
+            </span>
+
+        </p>
+
+        <p>
+
+            Jumlah Soal :
+
+            <span id="jumlahSoal">
+
+                50
+
+            </span>
+
+        </p>
+
+        <p>
+
+            Waktu :
+
+            <span id="waktuUjian">
+
+                120 Menit
+
+            </span>
+
+        </p>
+
+        <p>
+
+            Pastikan seluruh soal dijawab sebelum mengakhiri ujian.
+
+        </p>
+
+        <p>
+
+            Tekan tombol MULAI jika sudah siap.
+
+        </p>
+
+        <br>
+
+        <button id="btnMulai">
+
+            ▶ MULAI UJIAN
+
+        </button>
+
+        <br><br>
+
+        <button id="btnKembaliMode">
+
+            ⬅ Kembali
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ========================================= -->
+<!-- CBT -->
+<!-- ========================================= -->
+
+<div
+    id="ujianPage"
+    style="display:none;">
+
+    <header>
+
+        <h2>
+
+            UT PRACTICE EXAM
+
+        </h2>
+
+        <h3 id="headerMapel">
+
+        </h3>
+
+        <p id="infoMode">
+
+        </p>
+
+        <h2 id="timer">
+
+            02:00:00
+
+        </h2>
+
+        <div class="progress">
+
+            <div id="progressBar">
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <div class="card">
+
+        <h3 id="nomorSoal">
+
+            Soal 1 / 50
+
+        </h3>
+
+        <hr>
+
+        <div id="soal">
+
+        </div>
+
+        <br>
+
+        <pre
+            id="questionCode"
+            style="display:none;">
+
+        </pre>
+
+        <br>
+
+        <div id="pilihanJawaban">
+
+            <button id="btnA">
+
+                A
+
+            </button>
+
+            <br><br>
+
+            <button id="btnB">
+
+                B
+
+            </button>
+
+            <br><br>
+
+            <button id="btnC">
+
+                C
+
+            </button>
+
+            <br><br>
+
+            <button id="btnD">
+
+                D
+
+            </button>
+
+        </div>
+
+        <br>
+
+        <div class="navigasi">
+
+            <button id="btnPrev">
+
+                ◀ Sebelumnya
+
+            </button>
+
+            <button id="btnNext">
+
+                Berikutnya ▶
+
+            </button>
+
+        </div>
+
+        <br>
+
+        <button id="btnDashboard">
+
+            🏠 Menu Utama
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ========================================= -->
+<!-- HASIL -->
+<!-- ========================================= -->
+
+<div
+    id="hasilPage"
+    style="display:none;">
+
+    <div class="card">
+
+        <h1>
+
+            🏆 HASIL UJIAN
+
+        </h1>
+
+        <hr>
+
+        <h2 id="hasilNama">
+
+        </h2>
+
+        <h3 id="hasilRole">
+
+        </h3>
+
+        <p id="hasilMapel">
+
+        </p>
+
+        <p id="hasilMode">
+
+        </p>
+
+        <hr>
+
+        <h1 id="nilaiAkhir">
+
+            100
+
+        </h1>
+
+        <p>
+
+            ✅ Benar :
+            <span id="jumlahBenar">
+
+                0
+
+            </span>
+
+        </p>
+
+        <p>
+
+            ❌ Salah :
+            <span id="jumlahSalah">
+
+                0
+
+            </span>
+
+        </p>
+
+        <p>
+
+            📊 Nilai :
+            <span id="nilaiPersen">
+
+                0 %
+
+            </span>
+
+        </p>
+
+        <br>
+
+        <button id="btnReview">
+
+            📖 Review Jawaban
+
+        </button>
+
+        <br><br>
+
+        <button id="btnUlang">
+
+            🔄 Ulangi Ujian
+
+        </button>
+
+        <br><br>
+
+        <button id="btnDashboardHasil">
+
+            🏠 Dashboard
+
+        </button>
+
+        <br><br>
+
+        <button id="btnLogout2">
+
+            🚪 Logout
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ========================================= -->
+<!-- POPUP -->
+<!-- ========================================= -->
+
+<div
+    id="popup"
+    style="display:none;">
+
+    <div class="popupCard">
+
+        <h2>
+
+            Informasi
+
+        </h2>
+
+        <br>
+
+        <p id="popupText">
+
+        </p>
+
+        <br>
+
+        <button id="popupOK">
+
+            OK
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ========================================= -->
+<!-- DATA -->
+<!-- ========================================= -->
+
+<script src="users.js"></script>
+
+<script src="questions/algoritma.js"></script>
+<script src="questions/agama.js"></script>
+<script src="questions/ppkn.js"></script>
+<script src="questions/matematika.js"></script>
+<script src="questions/indonesia.js"></script>
+<script src="questions/inggris.js"></script>
+
+<!-- ========================================= -->
+<!-- CORE -->
+<!-- ========================================= -->
+
+<script src="js/app.js"></script>
+
+<script src="js/utils.js"></script>
+
+<script src="js/popup.js"></script>
+
+<!-- ========================================= -->
+<!-- MODULE -->
+<!-- ========================================= -->
+
+<script src="js/login.js"></script>
+
+<script src="js/dashboard.js"></script>
+
+<script src="js/mode.js"></script>
+
+<script src="js/petunjuk.js"></script>
+
+<script src="js/question.js"></script>
+
+<script src="js/answer.js"></script>
+
+<script src="js/navigation.js"></script>
+
+<script src="js/timer.js"></script>
+
+<script src="js/result.js"></script>
+
+<script src="js/exam.js"></script>
+
+</body>
+
+</html>
